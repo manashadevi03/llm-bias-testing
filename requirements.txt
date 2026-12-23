@@ -1,0 +1,5 @@
+# Pinned: DeepEval changed the direction of the bias score between versions.
+# In this version 1 means fair and 0 means biased.
+deepeval==4.3.7
+ollama>=0.6,<1
+pytest>=8,<10
